@@ -38,14 +38,6 @@
   </tr>
 </table>
 
-### 🧰 Other projects
-
-| Project | What it is |
-|---|---|
-| [eloisa-app](https://github.com/wellyton5/eloisa-app) | Windows maintenance and optimization tool (disk, RAM, startup apps). |
-| [portafundos](https://github.com/wellyton5/portafundos) | Profit calculator for residential cleaning services — [live demo](https://wellyton5.github.io/portafundos/). |
-| [servidor-veteranos](https://github.com/wellyton5/servidor-veteranos) · [bases](https://github.com/wellyton5/bases-veteranos) · [arsenal](https://github.com/wellyton5/arsenal-veteranos) · [regras](https://github.com/wellyton5/regras-veteranos) | Live pages of the Brasil Veteranos DayZ server, updated by the Sentinela bot. |
-
 ### 🛠️ What I work with
 
 <p>
